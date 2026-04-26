@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Política de Privacidad — Lo Kiero Barato</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap');
+
+  :root {
+    --bg: #0f0f0f;
+    --surface: #181818;
+    --border: #2a2a2a;
+    --accent: #f5c518;
+    --text: #e8e8e8;
+    --muted: #888;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.75;
+    min-height: 100vh;
+  }
+
+  header {
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 0;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    top: -60px; left: 50%;
+    transform: translateX(-50%);
+    width: 400px; height: 200px;
+    background: radial-gradient(ellipse, rgba(245,197,24,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: 1.6rem;
+    color: var(--accent);
+    letter-spacing: -0.02em;
+    margin-bottom: 0.25rem;
+  }
+
+  .subtitle {
+    font-size: 0.85rem;
+    color: var(--muted);
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 3rem 2rem 5rem;
+  }
+
+  .page-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.15;
+  }
+
+  .page-title span { color: var(--accent); }
+
+  .meta {
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin-bottom: 3rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section {
+    margin-bottom: 2.5rem;
+  }
+
+  h2 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 600;
+    font-size: 1.05rem;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  h2::before {
+    content: '';
+    display: inline-block;
+    width: 3px;
+    height: 1em;
+    background: var(--accent);
+    border-radius: 2px;
+  }
+
+  p {
+    color: #c8c8c8;
+    font-weight: 300;
+    margin-bottom: 0.75rem;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 0.75rem;
+  }
+
+  ul li {
+    color: #c8c8c8;
+    font-weight: 300;
+    padding: 0.3rem 0 0.3rem 1.25rem;
+    position: relative;
+  }
+
+  ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-size: 0.85em;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(245,197,24,0.3);
+    transition: border-color 0.2s;
+  }
+
+  a:hover { border-color: var(--accent); }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 1.25rem 1.5rem;
+    margin-top: 1rem;
+  }
+
+  .card p { margin: 0; font-size: 0.92rem; }
+
+  footer {
+    text-align: center;
+    padding: 2rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.8rem;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">LO KIERO BARATO</div>
+  <div class="subtitle">Documento legal</div>
+</header>
+
+<main>
+  <h1 class="page-title">Política de <span>Privacidad</span></h1>
+  <p class="meta">Última actualización: 26 de abril de 2026</p>
+
+  <section>
+    <h2>1. Responsable</h2>
+    <p>El responsable de este servicio es <strong>Lo Kiero Barato</strong>, canal de difusión de ofertas y chollos de Amazon y otras tiendas online. Puedes contactarnos en: <a href="mailto:lokierobarato@gmail.com">lokierobarato@gmail.com</a></p>
+  </section>
+
+  <section>
+    <h2>2. Qué información recopilamos</h2>
+    <p>Lo Kiero Barato es un servicio de publicación de ofertas. No recopilamos datos personales de forma activa. Sin embargo, las plataformas en las que operamos (Telegram, Facebook) pueden recopilar datos según sus propias políticas:</p>
+    <ul>
+      <li>Datos de uso de la plataforma (visitas, interacciones con publicaciones)</li>
+      <li>Datos estadísticos agregados y anónimos sobre el alcance de las publicaciones</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Finalidad del servicio</h2>
+    <p>Este canal tiene como único propósito informar a los usuarios de ofertas y descuentos disponibles en Amazon.es y otras tiendas. Los enlaces publicados pueden contener etiquetas de afiliado, lo que significa que podemos recibir una pequeña comisión si realizas una compra, sin coste adicional para ti.</p>
+  </section>
+
+  <section>
+    <h2>4. Cookies y rastreo</h2>
+    <p>Este sitio web no utiliza cookies propias ni sistemas de rastreo. Los enlaces a Amazon.es pueden generar cookies propias de Amazon según su política de privacidad, que puedes consultar en <a href="https://www.amazon.es/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ" target="_blank">amazon.es</a>.</p>
+  </section>
+
+  <section>
+    <h2>5. Programa de afiliados</h2>
+    <p>Lo Kiero Barato participa en el Programa de Afiliados de Amazon EU, un programa de publicidad para afiliados diseñado para ofrecer a sitios web un medio para obtener comisiones por publicidad mediante la creación de enlaces hacia Amazon.es.</p>
+    <div class="card">
+      <p>🛍️ Los precios y disponibilidad de los productos pueden variar. Los precios mostrados en el momento de la publicación pueden no estar vigentes en el momento de la compra.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>6. Derechos del usuario</h2>
+    <p>De acuerdo con el Reglamento General de Protección de Datos (RGPD), tienes derecho a:</p>
+    <ul>
+      <li>Acceder a tus datos personales</li>
+      <li>Rectificar datos inexactos</li>
+      <li>Solicitar la supresión de tus datos</li>
+      <li>Oponerte al tratamiento de tus datos</li>
+    </ul>
+    <p>Para ejercer estos derechos, contacta con nosotros en <a href="mailto:lokierobarato@gmail.com">lokierobarato@gmail.com</a></p>
+  </section>
+
+  <section>
+    <h2>7. Cambios en esta política</h2>
+    <p>Nos reservamos el derecho de modificar esta política de privacidad en cualquier momento. Los cambios entrarán en vigor desde su publicación en esta página.</p>
+  </section>
+
+  <section>
+    <h2>8. Contacto</h2>
+    <div class="card">
+      <p>📧 <a href="mailto:lokierobarato@gmail.com">lokierobarato@gmail.com</a><br>
+      📱 Canal de Telegram: <a href="https://t.me/lokierobarato" target="_blank">t.me/lokierobarato</a><br>
+      📘 Página de Facebook: <a href="https://www.facebook.com/lokierobarato" target="_blank">facebook.com/lokierobarato</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2026 Lo Kiero Barato · Todos los derechos reservados
+</footer>
+
+</body>
+</html>
